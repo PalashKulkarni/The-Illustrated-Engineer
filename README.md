@@ -1,6 +1,6 @@
 ![The Illustrated Engineer. Palash Kulkarni sits beside a blue curve marking the six chapters of the journey.](docs/readme/banner.webp)
 
-**Six chapters. One engineer in the making.** · [Planned production site](https://palash-being-built.vercel.app/)
+**Six chapters. One engineer in the making.** · [Experience the journey ↗](https://palash-being-built.vercel.app/)
 
 [The journey](#01--the-journey) · [Behind the engineering](#02--behind-the-engineering) · [Run locally](#03--run-locally)
 
