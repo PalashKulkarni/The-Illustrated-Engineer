@@ -1,0 +1,12 @@
+.git/
+.vercel/
+.next/
+node_modules/
+out/
+build/
+coverage/
+tests/
+*.tsbuildinfo
+*.log
+next-env.d.ts
+.env*
